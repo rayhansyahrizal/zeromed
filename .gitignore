@@ -1,2 +1,3 @@
 Datasets/
-/home/rayhan/zero-med/database.json
+database.json
+*.json
