@@ -1,0 +1,41 @@
+[
+  {
+    "image": "a8703e68-28c8-48a5-94fa-f583d59b013e.jpg",
+    "ground_truth": "Higher magnification showing arrangement of cells in typical whorling pattern (H&E stain, x400)",
+    "generated": "Task: generate a medical image description.\n\nreference descriptions:\n1. Photomicrograph showing hypo-cellular and hyper-cellular areas with spindle cells arranged in interlacing fascicles (H&E stain, x10)\n2. Case 1 FDCS of the tonsil, individual cells possess characteristic features, including a delicate nuclear membrane, vesicular nuclei, small but distinct nucleoli and indistinct cell borders. (H&E stain).\n3. Solitary fibrous at hematoxylin-eosin, 200X\n4. Periductal stromal tumor showing stromal overgrowth.\n5. Photomicrograph showing spindle-shaped and stellate cells in a copious myxoid stroma (H & E stain, x40)\n6. Photo of a single cell with a large number of spindly cells (h) and a small number (d) of",
+    "metrics": {
+      "bleu1": 0.08396946564885496,
+      "bleu2": 0.06225362478746055,
+      "rouge_l": 0.13008130081300814,
+      "medical_precision": 0.75,
+      "medical_recall": 0.75,
+      "medical_f1": 0.75
+    }
+  },
+  {
+    "image": "50909317-6512-4f2d-8573-0cfdc8b95d4e.jpg",
+    "ground_truth": "Lesional tissue showing diffuse positivity for smooth muscle actin (SMA) (IHC, x400)",
+    "generated": "Task: generate a medical image description.\n\nreference descriptions:\n1. Section showing individual tumor cells in single file pattern (H&E, x10)\n2. Intense cytoplasmic SMA staining of tumor smooth muscle cells (IHC stain, x400)\n3. Vimentin positive, 20x\n4. Tumor cells with positivity for vimentin (IHC, x400)\n5. Photomicrograph of silver-stained section of moderately differentiated squamous cell carcinoma (x40) and Inset (x100)\n6. Image of a tumor-free, non-cancerous tumor (X-ray, X-rays, and XCX) with a positive tumor cell count (positive tumor, negative tumor) in the presence of vientin\n(IH, y100, Y100-Y100), and a negative one in absence of it (Y-RAY, z100",
+    "metrics": {
+      "bleu1": 0.0970149253731343,
+      "bleu2": 0.06615597610743769,
+      "rouge_l": 0.08333333333333333,
+      "medical_precision": 0.0,
+      "medical_recall": 0.0,
+      "medical_f1": 0.0
+    }
+  },
+  {
+    "image": "f6c9aa46-7122-4e3e-b472-c1f789c55717.jpg",
+    "ground_truth": "Expression of p16 in normal oral epithelium",
+    "generated": "Task: generate a medical image description.\n\nreference descriptions:\n1. Expression of p27 in normal oral epithelium\n2. Lininig epithelium of OOC negative for bcl-2 (Right side) (IHC stain, x400)\n. (Left side, IHC stained, y400, Y400 stain)\n\n\n3. P27 expression in the olfactory bulb of the right ophthalmic bulb (left side).\n\n\n.\n\n (right side of ocular bulb, right side. )\n\n\n\n",
+    "metrics": {
+      "bleu1": 0.0759493670886076,
+      "bleu2": 0.062408647941429654,
+      "rouge_l": 0.1846153846153846,
+      "medical_precision": 0.0,
+      "medical_recall": 0.0,
+      "medical_f1": 0.0
+    }
+  }
+]

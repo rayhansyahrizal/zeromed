@@ -1,0 +1,102 @@
+[
+  {
+    "image": "98a7a9f2-cfd4-4865-b7ca-f7cf1ad10353.jpg",
+    "ground_truth": " Multinucleated, bizarre cell with nuclear dyskaryosis resulting from radiation (X100, Papanicolaou stain). ",
+    "generated": "Her ##2 / ce ##n - 17 ratio < 2 . 0 ) . her ##2 / ce ##n - 17 ratio < 2 . 0 ) . her ##2.",
+    "metrics": {
+      "bleu1": 0.048780487804878044,
+      "bleu2": 0.0349215147884789,
+      "rouge_l": 0.0
+    }
+  },
+  {
+    "image": "6e1d8960-fa32-4352-bece-5c771b3e2ed1.jpg",
+    "ground_truth": "Photomicrograph showing efferocytosis and cellular cannibalism together. The nuclei of engulfing cells showed the characteristic semilunar-shape (H&E stain, x400)",
+    "generated": "( c ##yt ##op ##las ##m of tumor cell ( h & e sta ##in , x ##400 ) , tumor cell ( h & e sta ##in , x.",
+    "metrics": {
+      "bleu1": 0.17777777777777776,
+      "bleu2": 0.11009637651263604,
+      "rouge_l": 0.19047619047619047
+    }
+  },
+  {
+    "image": "57ef9f7e-38bd-457e-a753-3860fc23d0aa.jpg",
+    "ground_truth": "Photomicrograph showing artifactual hyalinized connective tissue in unprocessed honey (H&E stain, x100)",
+    "generated": "The tumor is not ex ##cluded . the tumor is not ex ##cluded . the tumor is not ex ##cluded . the tumor is not ex ##cluded . 2 .",
+    "metrics": {
+      "bleu1": 0.0,
+      "bleu2": 0.0,
+      "rouge_l": 0.0
+    }
+  },
+  {
+    "image": "2d37daea-8c30-44a3-a580-106073545963.jpg",
+    "ground_truth": "High power shows the epithelium to be composed of pseudostratified columnar cells admixed with mucocytes (goblet cells) and intraepithelial mucin microcysts (H&E stain, x400)",
+    "generated": ", and no ##dula ##r areas of c ##yst ##ic cell ##ular elements of the tra ##bec ##ular bone ( h & e sta ##in , x ##200 ) .",
+    "metrics": {
+      "bleu1": 0.1875,
+      "bleu2": 0.10939874362342089,
+      "rouge_l": 0.16326530612244897
+    }
+  },
+  {
+    "image": "9b94645d-9b1e-4b74-8196-f3094b27efd6.jpg",
+    "ground_truth": "Photomicrograph showing neoplastic cells expressing strong positivity for CD20. (IHC stain, x100)",
+    "generated": "##s . the tumor was also seen in the left lower lo ##be of the right lower lo ##be of the right lower lo ##be of the right upper lo.",
+    "metrics": {
+      "bleu1": 0.025641025641025644,
+      "bleu2": 0.00821440096816907,
+      "rouge_l": 0.0
+    }
+  },
+  {
+    "image": "89d70824-2b00-4920-8d85-c4345f3b5738.jpg",
+    "ground_truth": "Immunohistochemistry profile showing positivity for LCA (CD 45)",
+    "generated": "H - cal ##des ##mon normal variant of the tumor cells ( original mag ##ni ##fication x ##400 ) h - cal ##des ##mon normal variant of the tumor cells.",
+    "metrics": {
+      "bleu1": 0.04444444444444445,
+      "bleu2": 0.010050378152592123,
+      "rouge_l": 0.0
+    }
+  },
+  {
+    "image": "4371be8b-89ab-40e6-bac6-ef6e6594772f.jpg",
+    "ground_truth": "Epithelial morphology showing hyperplasia in inflammatory gingival hyperplasia (H&E, x20)",
+    "generated": "C ##t pel ##vis with contrast : c ##t abdomen with contrast : c ##t pel ##vis with contrast : c ##t abdomen with contrast : c ##t pel ##vis.",
+    "metrics": {
+      "bleu1": 0.0,
+      "bleu2": 0.0,
+      "rouge_l": 0.0
+    }
+  },
+  {
+    "image": "d7a4d908-4ec0-43a6-8f43-b012289712c3.jpg",
+    "ground_truth": "Squamous cell carcinoma showing type 4 pattern of invasion (H&E stain, x100). H&E = Hematoxylin and eosin",
+    "generated": "Of the c ##rib ##rif ##or ##m , and the c ##rib ##rif ##or ##m , and the c ##rib ##rif ##or ##m , and the c ##rib ##rif ##or.",
+    "metrics": {
+      "bleu1": 0.06557377049180328,
+      "bleu2": 0.01045416746978633,
+      "rouge_l": 0.08888888888888888
+    }
+  },
+  {
+    "image": "67e5a151-2a34-4e6a-a199-e2404695345f.jpg",
+    "ground_truth": "Higher power magnification of figure 4 showing moderate nuclear and rare cytoplasmic SMA staining of the neoplastic lymphocytes, DAB, Hx, x40.",
+    "generated": ", h ##m ##w ##ck ( x ##100 ) , h ##m ##w ##ck ( x ##100 ) , h ##m ##w ##ck ( x ##100 ) , h ##m.",
+    "metrics": {
+      "bleu1": 0.07017543859649124,
+      "bleu2": 0.011194341570991122,
+      "rouge_l": 0.0
+    }
+  },
+  {
+    "image": "30dd02e8-be6e-4222-9e21-10b7bea41dfc.jpg",
+    "ground_truth": "Immunohistochemical staining of cyclin D1 in squamous cell carcinoma showing high expression (IHC stain, x100)",
+    "generated": ", and no ##dula ##r cell ##ular les ##ions , and no ##dula ##r cell ##ular les ##ions , and no ##dula ##r cell ##ular les ##ions , and no.",
+    "metrics": {
+      "bleu1": 0.036363636363636355,
+      "bleu2": 0.00820609939862218,
+      "rouge_l": 0.04878048780487805
+    }
+  }
+]

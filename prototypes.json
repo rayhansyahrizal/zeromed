@@ -1,0 +1,436 @@
+{
+  "queries": [
+    {
+      "timestamp": "2025-02-20 05:00:07.377965",
+      "query_results": [
+        {
+          "image_id": "cffbf29e-6844-4ca4-9126-ce6aed2428d8.jpg",
+          "similarity_score": 0.867911046317216,
+          "caption": "There is no positivity for estrogen receptor."
+        },
+        {
+          "image_id": "de6bd571-a062-4250-9451-d0bee1e61df4.jpg",
+          "similarity_score": 0.7045487396189657,
+          "caption": "Collection of mast cells near the basement membrane (toluidine blue stain, x100; inset x400)"
+        },
+        {
+          "image_id": "87c1919d-4d6a-4a41-91d7-1751337850cc.jpg",
+          "similarity_score": 0.6625708025142779,
+          "caption": "High power magnification showing moderately differentiated squamous cell carcinoma (H&E stain, x400)"
+        },
+        {
+          "image_id": "5ddbf8ca-b874-4f54-bd84-717b3b30995d.jpg",
+          "similarity_score": 0.6444324188880504,
+          "caption": "The myoepithelial component is positive for p27/kip-1 (cytoplasmic positivity)."
+        },
+        {
+          "image_id": "7ea202f3-ad0b-40dd-925d-7c319324cac9.jpg",
+          "similarity_score": 0.6303396248940312,
+          "caption": "Papillary carcinoma in the setting of Hashimoto thyroiditis CD56."
+        },
+        {
+          "image_id": "7cce171b-4c7f-494d-89ec-112b84a12f99.jpg",
+          "similarity_score": 0.610938709191814,
+          "caption": "Histological section showing mast cells in dental plaque-induced gingivitis (Toluidine blue stain, x400)"
+        },
+        {
+          "image_id": "95f095e2-a427-422e-8f22-914658eb265b.jpg",
+          "similarity_score": 0.6093353357539328,
+          "caption": "Arrow mark showing alcian blue positive mucoid material"
+        },
+        {
+          "image_id": "cedeea80-7be2-48e7-a5e1-b292d25e4ec1.jpg",
+          "similarity_score": 0.6060624444407707,
+          "caption": "Sarcomatoid mesothelioma with some desmoplastic features, labelled with 8G7G3/1 TTF-1. Same case as figure 4. TTF-1, thyroid transcription factor-1."
+        },
+        {
+          "image_id": "5ecfaaec-ac75-44d5-af9b-8724a0e3486f.jpg",
+          "similarity_score": 0.6053034382239808,
+          "caption": "Poorly-differentiated oral squamous cell carcinoma positive cells showing faint cytoplasmic and heterogeneous pattern of staining with majority of cells showing negative osteopontin staining, x40"
+        },
+        {
+          "image_id": "3df17f4c-dd8c-41d9-be64-1af9ae34fd2d.jpg",
+          "similarity_score": 0.5737408932986328,
+          "caption": "Absence of MUC1 immunoreactivity in glomeruli; 40hpf, scale bar: 50 mum."
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-02-20 05:00:09.008693",
+      "query_results": [
+        {
+          "image_id": "8212ea93-d698-480f-8073-08a5f341341a.jpg",
+          "similarity_score": 0.8217890161459348,
+          "caption": "Bcl-2 membranous staining of the neoplastic lymphocytes, DAB, Hx, x40."
+        },
+        {
+          "image_id": "46839732-e7a7-46de-b1dc-9134a68f5120.jpg",
+          "similarity_score": 0.7763611588470358,
+          "caption": "A case of metastatic hepatocellular carcinoma with positive cytoplasmic immunostaining for AFP;(immuoperoxidase, original magnification x400)"
+        },
+        {
+          "image_id": "2e331602-b4c5-46bd-96f5-f4421b84828c.jpg",
+          "similarity_score": 0.7460509571367882,
+          "caption": "CD68+ macrophages in acute cutaneous leishmaniasis"
+        },
+        {
+          "image_id": "40292afe-9183-4c7b-87c1-b555b56f8e40.jpg",
+          "similarity_score": 0.7357183516018788,
+          "caption": "Photomicrograph of poorly differentiated carcinoma showing reduced number of cells with programmed cell death 4 expression, with localization of expression to the cytoplasm (x40)"
+        },
+        {
+          "image_id": "cdec08d3-3f72-40f0-9d03-2c6d4d3fc892.jpg",
+          "similarity_score": 0.7291140706424113,
+          "caption": "p63 positivity in squamous cell carcinoma in submandibular salivary gland (IHC, x200)"
+        },
+        {
+          "image_id": "640a5def-b257-49c9-86c8-5fda4506737d.jpg",
+          "similarity_score": 0.7287594239091115,
+          "caption": "Photomicrograph showing centroblasts with vesicular nuclei, prominent nucleoli and basophilic cytoplasm (H&E stain, x400)"
+        },
+        {
+          "image_id": "c511d0be-8f52-4efa-a836-0b7da6c4bb1e.jpg",
+          "similarity_score": 0.7165434043715319,
+          "caption": "Immunohistochemistry positive for Pax 5"
+        },
+        {
+          "image_id": "a38f51a7-a5c4-4bbf-a245-a305e6ccb214.jpg",
+          "similarity_score": 0.7115797170653859,
+          "caption": "Plasmacytoma. Oil immersion Microwave processed"
+        },
+        {
+          "image_id": "8aee53a5-eaac-4caf-91e0-0fba50590955.jpg",
+          "similarity_score": 0.7115797170653859,
+          "caption": "Plasmacytoma. Oil immersion Conventional processed"
+        },
+        {
+          "image_id": "933d1a0e-2512-4cd7-8abe-110f0bfa3a48.jpg",
+          "similarity_score": 0.7018136438096224,
+          "caption": "Positivity for CYP3A4 (brown label) in the cytoplasm of hepatocytes with plates of one cell thick between sinusoids (S) near inflammatory focus (I) of hepatitis. Scale bar: 50 mum."
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-02-20 05:00:09.949078",
+      "query_results": [
+        {
+          "image_id": "d29d60f4-f7b1-4543-8c3f-2e17ac143188.jpg",
+          "similarity_score": 0.7081558285640731,
+          "caption": "Photomicrograph showing cystic wall composed of fibrous tissue and lined by stratified squamous, nonkeratinized epithelium x10"
+        },
+        {
+          "image_id": "09774648-61d8-4246-aeb6-3cdbd873d5a9.jpg",
+          "similarity_score": 0.7073355252474857,
+          "caption": "Histopathological image showing strands of epithelium lined by columnar cells and areas of spindle-shaped cells (H&E stain, x100)"
+        },
+        {
+          "image_id": "147def1e-a932-45e2-8c71-7ed96bae5d5a.jpg",
+          "similarity_score": 0.7061043579943995,
+          "caption": "Hematoxylin and eosin stained, wholemount view of the lesion (x10 magnification) with peripheral trabecular bone and scattered fibrovascular connective tissue, filling the numerous intertrabecular spaces. The osteoma is comprised of cancellous bone, which contains numerous fibrovascular channels"
+        },
+        {
+          "image_id": "227a63f0-8677-494b-8cb0-7f62dbfac330.jpg",
+          "similarity_score": 0.7000831494799319,
+          "caption": "H and E section showing odontogenic island, x100"
+        },
+        {
+          "image_id": "dbf428f8-37c3-4f74-aa68-cf2ac825c4b5.jpg",
+          "similarity_score": 0.6962646960715861,
+          "caption": "Highly vascular connective tissue exhibiting numerous blood capillaries"
+        },
+        {
+          "image_id": "10e14deb-70db-47c8-98a8-8052a376128a.jpg",
+          "similarity_score": 0.6926431754236153,
+          "caption": "Muscle of Gastrointestinal Wall with Infiltrative Fibromatosis"
+        },
+        {
+          "image_id": "44a0a463-85f1-49c1-b03a-2013c69b32a1.jpg",
+          "similarity_score": 0.690850675312569,
+          "caption": "Histological images of the tumor with spindle cells and intersecting growth pattern Hemotoxylin eosin staining 5 x."
+        },
+        {
+          "image_id": "4012d6e6-418a-43e8-9a42-c81ab8ff6462.jpg",
+          "similarity_score": 0.6900443008714507,
+          "caption": "Radiograph shows a soft tissue mass covering the maxillary sinus, extending into infratemporal area and the floor of the orbit"
+        },
+        {
+          "image_id": "30548d62-1391-4efb-97f9-64bd5bff2684.jpg",
+          "similarity_score": 0.6761088022388312,
+          "caption": "H and E section showing cystic lumen lined by parakeratinized stratified squamous epithelium. x100"
+        },
+        {
+          "image_id": "8884f604-8f59-4cdb-9eb4-8f487f625753.jpg",
+          "similarity_score": 0.6759086331270712,
+          "caption": "A tumour composed of spindle cells arranged into fascicles (case 2). x10."
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-02-20 05:03:09.551398",
+      "query_results": [
+        {
+          "image_id": "6d2ab64b-5cd2-4e32-a0a6-4a256b978c54.jpg",
+          "similarity_score": 0.7598461636522549,
+          "caption": "Photomicrograph showing hypo-cellular and hyper-cellular areas with spindle cells arranged in interlacing fascicles (H&E stain, x10)"
+        },
+        {
+          "image_id": "b84be04d-6d75-4873-96fc-efad313a7c9c.jpg",
+          "similarity_score": 0.7039841025303806,
+          "caption": "Solitary fibrous at hematoxylin-eosin, 200X"
+        },
+        {
+          "image_id": "e04587cc-2b4f-4024-9b15-11a396a3a634.jpg",
+          "similarity_score": 0.6918547039302405,
+          "caption": "Periductal stromal tumor showing stromal overgrowth."
+        },
+        {
+          "image_id": "a2e02efb-cc70-45f6-9484-d8b46ec818ee.jpg",
+          "similarity_score": 0.6886604026472054,
+          "caption": "Histological findings of central giant cell granuloma: the tumor consists of spindled fibroblasts admixed with numerous multinucleated giant cells that tend to be arranged in small clusters. They contain fewer nuclei than seen in giant cell tumour of bone. Scattered lymphocytes are present (hematoxylin-eosin stain, original magnification x200)."
+        },
+        {
+          "image_id": "0a91ea85-8365-4b30-b519-714648e7fa6e.jpg",
+          "similarity_score": 0.6856664668771542,
+          "caption": "Infiltrating lobular carcinoma of the breast with focal signet-ring appearance (asterisk)."
+        },
+        {
+          "image_id": "833b2882-7068-4ac2-972d-a40ab4278af0.jpg",
+          "similarity_score": 0.6797991220468922,
+          "caption": "H and E section reveals connective tissue with cords or islands of odontogenic epithelium (x100)"
+        },
+        {
+          "image_id": "0ea10396-8f05-4475-ac6d-a8ebf06bc057.jpg",
+          "similarity_score": 0.6710627654636157,
+          "caption": "Vimentin positive, 20x"
+        },
+        {
+          "image_id": "812863d4-5c37-4f94-807f-27a7da7b37aa.jpg",
+          "similarity_score": 0.6696579938910693,
+          "caption": "Field showing interlacing fascicles of spindle-shaped cells"
+        },
+        {
+          "image_id": "0f9fce12-667c-41f5-8f8d-ddcc41d5a2d1.jpg",
+          "similarity_score": 0.6582548404642357,
+          "caption": "Scant distribution of lesional fibroblastic cells in dense collagenous matrix (H and E, 10x)"
+        },
+        {
+          "image_id": "7708c9b7-8102-437c-9528-d31139146cd5.jpg",
+          "similarity_score": 0.6533157552222231,
+          "caption": "Intense cytoplasmic SMA staining of tumor smooth muscle cells (IHC stain, x400)"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-02-20 05:03:10.799665",
+      "query_results": [
+        {
+          "image_id": "4b5b1b4b-2983-47b4-9906-649eda9371d2.jpg",
+          "similarity_score": 0.7390750031885279,
+          "caption": "Section showing individual tumor cells in single file pattern (H&E, x10)"
+        },
+        {
+          "image_id": "7708c9b7-8102-437c-9528-d31139146cd5.jpg",
+          "similarity_score": 0.6708684001384406,
+          "caption": "Intense cytoplasmic SMA staining of tumor smooth muscle cells (IHC stain, x400)"
+        },
+        {
+          "image_id": "0ea10396-8f05-4475-ac6d-a8ebf06bc057.jpg",
+          "similarity_score": 0.66170848141356,
+          "caption": "Vimentin positive, 20x"
+        },
+        {
+          "image_id": "5c19a266-cdb5-442d-8ee6-cad7cfc7679f.jpg",
+          "similarity_score": 0.6358205839862048,
+          "caption": "Tumor cells with positivity for vimentin (IHC, x400)"
+        },
+        {
+          "image_id": "42a28cf8-028b-4104-bbd0-c29625b40988.jpg",
+          "similarity_score": 0.6263016680333104,
+          "caption": "Photomicrograph of silver-stained section of moderately differentiated squamous cell carcinoma (x40) and Inset (x100)"
+        },
+        {
+          "image_id": "79358db3-3e69-497d-a779-3bc0daf68742.jpg",
+          "similarity_score": 0.6246568589264087,
+          "caption": "CLL Cells Express VEGF. A) CLL Cells in all 21 cases tested by immunohistochemistry were consistently VEGF positive. The majority of the cells in this field are lymphocytes which are VEGF positive. Granulocytes had more intense VEGF reactivity, and erythroid cells, as seen at the center of the field, were negative."
+        },
+        {
+          "image_id": "833b2882-7068-4ac2-972d-a40ab4278af0.jpg",
+          "similarity_score": 0.593986726587368,
+          "caption": "H and E section reveals connective tissue with cords or islands of odontogenic epithelium (x100)"
+        },
+        {
+          "image_id": "4ea38001-19aa-4419-9d6b-d851453b82ad.jpg",
+          "similarity_score": 0.5852529802412385,
+          "caption": "Case 2: High-power photomicrograph showing anaplastic changes in the cystic epithelium (H and E, x400)"
+        },
+        {
+          "image_id": "4c9bc18e-017b-4fce-9868-a285ba8212c1.jpg",
+          "similarity_score": 0.5727773226729281,
+          "caption": "Section showing luminal proliferation (H and E, 10x)"
+        },
+        {
+          "image_id": "e9e0b311-040e-4947-ab0b-eb491fd44196.jpg",
+          "similarity_score": 0.5611265020882777,
+          "caption": "Ceruminous adenocarcinoma, NOS. Hyperchromatic and moderately pleomorphic cells demonstrating a dual cell layer. The inner, more eosinophilic cells, are apocrine cells with focal decapitation secretions, while the outer layer is composed of myoepithelial cells"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-02-20 05:03:11.832203",
+      "query_results": [
+        {
+          "image_id": "4eb316ad-2778-473e-809d-48b3d9bb04e0.jpg",
+          "similarity_score": 0.6770101901561764,
+          "caption": "Expression of p27 in normal oral epithelium"
+        },
+        {
+          "image_id": "92792e88-bb00-4944-9db0-ca4511e0a9be.jpg",
+          "similarity_score": 0.6221644040810786,
+          "caption": "Lininig epithelium of OOC negative for bcl-2 (Right side) (IHC stain, x400)"
+        },
+        {
+          "image_id": "05eec767-c67b-44a3-8e18-902fba4f9164.jpg",
+          "similarity_score": 0.560010122287314,
+          "caption": "Anti-proliferating cell nuclear antigen antibody staining in oral lichen planus"
+        },
+        {
+          "image_id": "99b44cdb-ce52-4706-a741-874f9856beb1.jpg",
+          "similarity_score": 0.5359782178332885,
+          "caption": "Orthokeratinized odontogenic cyst: Alpha-smooth muscle actin expression by myofibroblasts just below the epithelium (x40)"
+        },
+        {
+          "image_id": "47e7df94-1a05-4a25-a674-92e285f46971.jpg",
+          "similarity_score": 0.5302491605278893,
+          "caption": "Membranous immunoexpression of CD4 in control. Immunohistochemistry. Total magnification x100"
+        },
+        {
+          "image_id": "44735269-adc3-4369-91f7-47a6938447c1.jpg",
+          "similarity_score": 0.5243910449612794,
+          "caption": "Expression of p16 in low-risk potentially malignant disorders"
+        },
+        {
+          "image_id": "5fdfd5b4-a812-45cf-af09-bcfb3780dff5.jpg",
+          "similarity_score": 0.5223785374234298,
+          "caption": "Sections showing epithelium and connective tissue (group 2) (H&E stain, x200)"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-02-20 05:03:42.588636",
+      "query_results": []
+    },
+    {
+      "timestamp": "2025-02-20 05:03:42.898694",
+      "query_results": []
+    },
+    {
+      "timestamp": "2025-02-20 05:03:43.195547",
+      "query_results": []
+    },
+    {
+      "timestamp": "2025-02-20 05:04:38.178473",
+      "query_results": [
+        {
+          "image_id": "6d2ab64b-5cd2-4e32-a0a6-4a256b978c54.jpg",
+          "similarity_score": 0.7598461636522549,
+          "caption": "Photomicrograph showing hypo-cellular and hyper-cellular areas with spindle cells arranged in interlacing fascicles (H&E stain, x10)"
+        },
+        {
+          "image_id": "b84be04d-6d75-4873-96fc-efad313a7c9c.jpg",
+          "similarity_score": 0.7039841025303806,
+          "caption": "Solitary fibrous at hematoxylin-eosin, 200X"
+        },
+        {
+          "image_id": "e04587cc-2b4f-4024-9b15-11a396a3a634.jpg",
+          "similarity_score": 0.6918547039302405,
+          "caption": "Periductal stromal tumor showing stromal overgrowth."
+        },
+        {
+          "image_id": "a2e02efb-cc70-45f6-9484-d8b46ec818ee.jpg",
+          "similarity_score": 0.6886604026472054,
+          "caption": "Histological findings of central giant cell granuloma: the tumor consists of spindled fibroblasts admixed with numerous multinucleated giant cells that tend to be arranged in small clusters. They contain fewer nuclei than seen in giant cell tumour of bone. Scattered lymphocytes are present (hematoxylin-eosin stain, original magnification x200)."
+        },
+        {
+          "image_id": "0a91ea85-8365-4b30-b519-714648e7fa6e.jpg",
+          "similarity_score": 0.6856664668771542,
+          "caption": "Infiltrating lobular carcinoma of the breast with focal signet-ring appearance (asterisk)."
+        },
+        {
+          "image_id": "833b2882-7068-4ac2-972d-a40ab4278af0.jpg",
+          "similarity_score": 0.6797991220468922,
+          "caption": "H and E section reveals connective tissue with cords or islands of odontogenic epithelium (x100)"
+        },
+        {
+          "image_id": "0ea10396-8f05-4475-ac6d-a8ebf06bc057.jpg",
+          "similarity_score": 0.6710627654636157,
+          "caption": "Vimentin positive, 20x"
+        },
+        {
+          "image_id": "812863d4-5c37-4f94-807f-27a7da7b37aa.jpg",
+          "similarity_score": 0.6696579938910693,
+          "caption": "Field showing interlacing fascicles of spindle-shaped cells"
+        },
+        {
+          "image_id": "0f9fce12-667c-41f5-8f8d-ddcc41d5a2d1.jpg",
+          "similarity_score": 0.6582548404642357,
+          "caption": "Scant distribution of lesional fibroblastic cells in dense collagenous matrix (H and E, 10x)"
+        },
+        {
+          "image_id": "7708c9b7-8102-437c-9528-d31139146cd5.jpg",
+          "similarity_score": 0.6533157552222231,
+          "caption": "Intense cytoplasmic SMA staining of tumor smooth muscle cells (IHC stain, x400)"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-02-20 05:04:39.412268",
+      "query_results": [
+        {
+          "image_id": "4b5b1b4b-2983-47b4-9906-649eda9371d2.jpg",
+          "similarity_score": 0.7390750031885279,
+          "caption": "Section showing individual tumor cells in single file pattern (H&E, x10)"
+        },
+        {
+          "image_id": "7708c9b7-8102-437c-9528-d31139146cd5.jpg",
+          "similarity_score": 0.6708684001384406,
+          "caption": "Intense cytoplasmic SMA staining of tumor smooth muscle cells (IHC stain, x400)"
+        },
+        {
+          "image_id": "0ea10396-8f05-4475-ac6d-a8ebf06bc057.jpg",
+          "similarity_score": 0.66170848141356,
+          "caption": "Vimentin positive, 20x"
+        },
+        {
+          "image_id": "5c19a266-cdb5-442d-8ee6-cad7cfc7679f.jpg",
+          "similarity_score": 0.6358205839862048,
+          "caption": "Tumor cells with positivity for vimentin (IHC, x400)"
+        },
+        {
+          "image_id": "42a28cf8-028b-4104-bbd0-c29625b40988.jpg",
+          "similarity_score": 0.6263016680333104,
+          "caption": "Photomicrograph of silver-stained section of moderately differentiated squamous cell carcinoma (x40) and Inset (x100)"
+        },
+        {
+          "image_id": "79358db3-3e69-497d-a779-3bc0daf68742.jpg",
+          "similarity_score": 0.6246568589264087,
+          "caption": "CLL Cells Express VEGF. A) CLL Cells in all 21 cases tested by immunohistochemistry were consistently VEGF positive. The majority of the cells in this field are lymphocytes which are VEGF positive. Granulocytes had more intense VEGF reactivity, and erythroid cells, as seen at the center of the field, were negative."
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-02-20 05:04:40.449463",
+      "query_results": [
+        {
+          "image_id": "4eb316ad-2778-473e-809d-48b3d9bb04e0.jpg",
+          "similarity_score": 0.6770101901561764,
+          "caption": "Expression of p27 in normal oral epithelium"
+        },
+        {
+          "image_id": "92792e88-bb00-4944-9db0-ca4511e0a9be.jpg",
+          "similarity_score": 0.6221644040810786,
+          "caption": "Lininig epithelium of OOC negative for bcl-2 (Right side) (IHC stain, x400)"
+        }
+      ]
+    }
+  ]
+}
