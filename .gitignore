@@ -1,4 +1,42 @@
+# Data
 Datasets/
 database.json
 *.json
 roco-dataset/
+
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# Model weights
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.h5
+*.npy
+*.npz
+
+# Logs / experiment tracking
+*.log
+wandb/
+runs/
+lightning_logs/
+mlruns/
+outputs/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Claude local settings
+.claude/settings.local.json
